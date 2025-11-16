@@ -1,0 +1,49 @@
+# FinCrime Guardian - Requirements
+# On-Device Fraud Detection for Snapdragon NPU
+
+# Core dependencies
+numpy>=1.24.0
+opencv-python>=4.8.0
+onnxruntime>=1.16.0
+
+# Qualcomm AI Hub integration
+qai-hub>=1.0.0
+
+# Optional: Qualcomm AI Hub Models (for pre-built models)
+# qai-hub-models>=1.0.0
+
+# Qualcomm NPU support
+# Install Qualcomm QNN SDK and ONNX Runtime with QNN provider
+# See: https://developer.qualcomm.com/docs/qnn/
+
+# Audio processing
+pyaudio>=0.2.13
+# Note: On Windows, may need to install PortAudio separately
+
+# OCR support (optional, can use ONNX OCR models instead)
+pytesseract>=0.3.10
+Pillow>=10.0.0
+
+# Cryptography for encrypted logging
+cryptography>=41.0.0
+
+# Interactive Dashboard (Streamlit)
+streamlit>=1.28.0
+plotly>=5.17.0
+pandas>=2.0.0
+Pillow>=10.0.0
+
+# Optional: For advanced text processing
+# transformers>=4.30.0  # If using HuggingFace tokenizers
+
+# Development dependencies (optional)
+# pytest>=7.4.0
+# black>=23.0.0
+# flake8>=6.0.0
+
+# Note: For NPU acceleration, ensure you have:
+# 1. Qualcomm QNN SDK installed
+# 2. ONNX Runtime with QNN provider support
+# 3. Windows on Snapdragon development environment
+# See documentation for setup instructions
+
